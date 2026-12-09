@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI計算ツール</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-red-300 flex items-center p-4 flex-col">
+    <header class="bg-white shadow w-full">
+        <h1 class="text-2xl font-bold text-center">BMI計算ツール</h1>
+    </header>
+    <div class="bg-white gap-4 p-4 mt-12 rounded-lg shadow flex flex-col text-2xl">
+        <label>身長
+        </label>
+        <input id="height"type="number" placeholder="○○cm">
+    </div>
+    <div class="bg-white gap-4 p-4 mt-6 rounded-lg shadow flex flex-col text-2xl">
+        <label>体重
+        </label>
+        <input id="weight"type="number" placeholder="○○kg">
+    </div>
+
+    <script>
+     function calcBmi(height, weight) {
+        const height = document.getElementById("height").value;
+        
+      }
+
+      document.getElementById("height").addEventListener("input", calcBmi);
+      document.getElementById("weight").addEventListener("input", calcBmi);
+      
+    </script>
+
+  </body>
+</html>
